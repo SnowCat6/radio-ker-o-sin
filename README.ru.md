@@ -14,6 +14,7 @@
 ![Лицензия](https://img.shields.io/badge/license-Apache--2.0-2C6E49)
 ![Веса](https://img.shields.io/badge/model%20weights-CC--BY--NC--4.0-D4A24E)
 ![Статус](https://img.shields.io/badge/status-alpha-9A3B3B)
+![Релиз](https://img.shields.io/github/v/release/SnowCat6/radio-ker-o-sin?include_prereleases&label=release&color=4E5B6E)
 ![Рантайм](https://img.shields.io/badge/runtime-local--only-1F6F8B)
 
 <img src="assets/screenshots/home-dark.png" width="380" alt="Главное окно эфира Radio KER-O-SIN">
@@ -107,8 +108,9 @@ flowchart LR
 Нужен Mac с **macOS 26** или новее и **Apple Silicon**. Компилировать ничего не
 требуется.
 
-1. Скачайте установщик:
-   [`artifacts/macos/release/Radio KER-O-SIN-0.1.0-alpha.dmg`](artifacts/macos/release/Radio%20KER-O-SIN-0.1.0-alpha.dmg).
+1. Скачайте установщик из раздела
+   [**Releases**](https://github.com/SnowCat6/radio-ker-o-sin/releases/latest):
+   `Radio KER-O-SIN-0.1.0-alpha.dmg` (копия лежит и в `artifacts/macos/release/`).
 2. Откройте образ и перетащите **Radio KER-O-SIN** в «Программы».
 3. Сборка подписана ad-hoc: на другом Mac первый запуск может попросить
    подтверждение - правый клик по приложению и **Открыть**. Это не повреждение файла.
