@@ -1,0 +1,47 @@
+Radio KER-O-SIN
+Copyright 2026 SnowCat
+
+This product includes software and model files developed by third parties.
+The Apache-2.0 licence in LICENSE covers the source code of this repository
+only. It does not relicense the components listed below.
+
+Third-party software included in this repository
+------------------------------------------------
+yue2.cpp
+  Project:  ServeurpersoCom/yue2.cpp
+  Commit:   892b9b0311512a1c45e42d6403881d17a991b87c
+  Licence:  MIT
+  Files:    platforms/engine/third_party/yue2.cpp/**
+
+ggml (vendored inside yue2.cpp)
+  Project:  ggml-org/ggml (as shipped by yue2.cpp)
+  Licence:  MIT
+
+Steinberg VST3 SDK
+  Project:  steinbergmedia/vst3sdk
+  Licence:  MIT (dual licence, MIT option used)
+  Files:    platforms/engine/third_party/vst3sdk/**
+
+shared-rs crates used by the in-process DSP chain
+  Project:  VPRO/shared-rs (shared-kernel, shared-contracts-core,
+            shared-filters-dsp)
+  Licence:  MIT OR Apache-2.0
+  Files:    shared-rs/**
+
+Xcode, the Swift toolchain, CMake and XcodeGen are build tools. They are not
+linked into the application and are governed by their own licences.
+
+Model weights (not included in this repository)
+-----------------------------------------------
+Serveurperso/YuE2-GGUF
+  Project:  https://huggingface.co/Serveurperso/YuE2-GGUF
+  Licence:  CC-BY-NC-4.0 (non-commercial)
+
+The application downloads these weights itself from the authors' repository.
+They are not part of this repository in any form. Rights to generated music
+depend on the licence of the weights and on the rights in the input lyrics;
+this repository grants no commercial right to generated audio.
+
+The licence of the original YuE research model is not restated here because it
+is not distributed with this repository. Check the model authors' terms before
+publishing generated music.
