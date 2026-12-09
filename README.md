@@ -14,7 +14,7 @@
 ![License](https://img.shields.io/badge/license-Apache--2.0-2C6E49)
 ![Weights](https://img.shields.io/badge/model%20weights-CC--BY--NC--4.0-D4A24E)
 ![Status](https://img.shields.io/badge/status-alpha-9A3B3B)
-![Release](https://img.shields.io/github/v/release/SnowCat6/radio-ker-o-sin?include_prereleases&label=release&color=4E5B6E)
+![Release](https://img.shields.io/github/v/release/SnowCat6/radio-ker-o-sin?label=release&color=4E5B6E)
 ![Runtime](https://img.shields.io/badge/runtime-local--only-1F6F8B)
 
 <img src="assets/screenshots/home-dark.png" width="380" alt="Main broadcast window of Radio KER-O-SIN">
