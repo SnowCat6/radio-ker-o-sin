@@ -130,6 +130,12 @@ knob, the rest off.
 
 ## Formats and installation
 
+<p align="center">
+  <a href="https://github.com/SnowCat6/radio-ker-o-sin/releases/latest"><b>Download the plug-ins — macOS and Windows &nbsp;→</b></a>
+  <br>
+  <sub>Attached to the latest release of the station: signed bundles, no installer, no daemon.</sub>
+</p>
+
 | Platform | Formats | Where it goes |
 |---|---|---|
 | **macOS 26+, Apple Silicon** | VST3 · AUv2 · standalone | `~/Library/Audio/Plug-Ins/VST3/RadioReviver.vst3`, `~/Library/Audio/Plug-Ins/Components/RadioReviver.component`, or run the app |

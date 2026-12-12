@@ -117,7 +117,7 @@ to be compiled.
 
 1. Download the installer from
    [**Releases**](https://github.com/SnowCat6/radio-ker-o-sin/releases/latest):
-   `Radio KER-O-SIN-0.1.0-alpha.dmg` (a copy also sits in `artifacts/macos/release/`).
+   `Radio-KER-O-SIN-0.2.0-alpha.dmg` (a copy also sits in `artifacts/macos/release/`).
 2. Open the image and drag **Radio KER-O-SIN** into **Applications**.
 3. The build is ad-hoc signed: on another Mac the first launch may ask for
    confirmation - right-click the app and choose **Open**. This is not a damaged file.
@@ -163,6 +163,7 @@ The public branch ships the application and its description, not the source code
 ├── PLUGINS.md, PLUGINS.ru.md plug-in set: formats, panel and how every control works
 ├── assets/                   brand, icons and screenshots used on this page
 ├── artifacts/macos/release/  installer, SHA256SUMS and RELEASE.md
+├── artifacts/plugins/        Radio Reviver archives for macOS and Windows
 ├── LICENSE                   Apache-2.0 for the code
 └── NOTICE                    licences of the bundled third-party parts
 ```
@@ -191,7 +192,7 @@ The macOS build is Apple Silicon only (`arm64`).
 
 ## Status
 
-`0.1.0-alpha`. The macOS app is used daily by the author for real listening and
+`0.2.0-alpha`. The macOS app is used daily by the author for real listening and
 generation. This branch ships installers built from the private trunk; the source
 code is not published here.
 

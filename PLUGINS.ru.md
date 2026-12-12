@@ -132,6 +132,12 @@ flowchart LR
 
 ## Форматы и установка
 
+<p align="center">
+  <a href="https://github.com/SnowCat6/radio-ker-o-sin/releases/latest"><b>Скачать плагины — macOS и Windows &nbsp;→</b></a>
+  <br>
+  <sub>Приложены к последнему релизу станции: подписанные бандлы, без установщика и без демона.</sub>
+</p>
+
 | Система | Форматы | Куда класть |
 |---|---|---|
 | **macOS 26+, Apple Silicon** | VST3 · AUv2 · standalone | `~/Library/Audio/Plug-Ins/VST3/RadioReviver.vst3`, `~/Library/Audio/Plug-Ins/Components/RadioReviver.component` — или запустить приложение |
