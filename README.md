@@ -42,6 +42,12 @@ runtime path.
 **Support:** the project asks for access to models, not money — see
 [Support the station](#support-the-station).
 
+<p align="center">
+  <a href="PLUGINS.md"><b>Radio Reviver — the station's voice as a plug-in: VST3 · AU · standalone &nbsp;→</b></a>
+  <br>
+  <sub>The same restoration stage the station airs through, now inside your DAW — macOS and Windows.</sub>
+</p>
+
 ## What it does
 
 | Area | What is inside |
@@ -154,6 +160,7 @@ The public branch ships the application and its description, not the source code
 ```
 .
 ├── README.md, README.ru.md   description of the app (English / Russian)
+├── PLUGINS.md, PLUGINS.ru.md plug-in set: formats, panel and how every control works
 ├── assets/                   brand, icons and screenshots used on this page
 ├── artifacts/macos/release/  installer, SHA256SUMS and RELEASE.md
 ├── LICENSE                   Apache-2.0 for the code
