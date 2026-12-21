@@ -8,7 +8,7 @@
 ```
 artifacts/
 ├── macos/
-│   └── release/   Radio-KER-O-SIN-0.2.0-alpha.dmg, SHA256SUMS, RELEASE.md
+│   └── release/   Radio-KER-O-SIN-0.3.0-beta.dmg, SHA256SUMS, RELEASE.md
 └── plugins/       RadioReviver-0.2.0-macos.zip, RadioReviver-0.2.0-windows.zip, SHA256SUMS
 ```
 

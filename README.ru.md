@@ -13,7 +13,7 @@
 ![Rust](https://img.shields.io/badge/Rust-2024-000000?logo=rust&logoColor=white)
 ![Лицензия](https://img.shields.io/badge/license-Apache--2.0-2C6E49)
 ![Веса](https://img.shields.io/badge/model%20weights-CC--BY--NC--4.0-D4A24E)
-![Статус](https://img.shields.io/badge/status-alpha-9A3B3B)
+![Статус](https://img.shields.io/badge/status-beta-9A3B3B)
 ![Релиз](https://img.shields.io/github/v/release/SnowCat6/radio-ker-o-sin?label=release&color=4E5B6E)
 ![Рантайм](https://img.shields.io/badge/runtime-local--only-1F6F8B)
 
@@ -116,7 +116,7 @@ flowchart LR
 
 1. Скачайте установщик из раздела
    [**Releases**](https://github.com/SnowCat6/radio-ker-o-sin/releases/latest):
-   `Radio-KER-O-SIN-0.2.0-alpha.dmg` (копия лежит и в `artifacts/macos/release/`).
+   `Radio-KER-O-SIN-0.3.0-beta.dmg` (копия лежит и в `artifacts/macos/release/`).
 2. Откройте образ и перетащите **Radio KER-O-SIN** в «Программы».
 3. Сборка подписана ad-hoc: на другом Mac первый запуск может попросить
    подтверждение - правый клик по приложению и **Открыть**. Это не повреждение файла.
@@ -161,7 +161,6 @@ Apache-2.0 этого репозитория покрывает только к�
 ├── PLUGINS.md, PLUGINS.ru.md набор плагинов: форматы, панель и как работает каждый контрол
 ├── assets/                   бренд, иконки и кадры, использованные на странице
 ├── artifacts/macos/release/  установщик, SHA256SUMS и RELEASE.md
-├── artifacts/plugins/        архивы Radio Reviver для macOS и Windows
 ├── LICENSE                   Apache-2.0 для кода
 └── NOTICE                    лицензии встроенных сторонних частей
 ```
@@ -190,7 +189,7 @@ Apache-2.0 этого репозитория покрывает только к�
 
 ## Статус
 
-`0.2.0-alpha`. Приложение для macOS автор использует каждый день для настоящего
+`0.3.0-beta`. Приложение для macOS автор использует каждый день для настоящего
 эфира и генерации. Эта ветка отдаёт установщики из приватной магистрали;
 исходный код здесь не публикуется.
 
